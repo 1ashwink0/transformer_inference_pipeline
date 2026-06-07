@@ -1,0 +1,24 @@
+# ==========================================
+# 🛑 IGNORE HEAVY MACHINE LEARNING ARTIFACTS
+# ==========================================
+# Ignore the raw downloaded PyTorch model weights
+distilbert_sst2/
+
+# Ignore the compiled ONNX model graphs (FP32 and INT8)
+distilbert_onnx/
+
+# Ignore local datasets downloads
+*.parquet
+
+# ==========================================
+# 🛑 IGNORE LOCAL SYSTEM / CACHE INTERFERENCE
+# ==========================================
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# ==========================================
+# 🛑 IGNORE STRAY CONVERSATIONAL TEXT FILES
+# ==========================================
+*.txt
+!requirements.txt
